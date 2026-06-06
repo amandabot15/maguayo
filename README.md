@@ -2,6 +2,8 @@
 
 I’m a Product Engineer experienced in  software. In the past 15 years, I’ve led projects and worked within teams, I’ve built and launched multiple SaaS platforms using Python, Go and JavaScript (Django, FastAPI, Express, Vue.js, React, Next.js, VanillaJS), and I’ve architected scalable backends and APIs. At Insectius, I combined software and industrial engineering: I invented and patented three machines, programmed Kuka robotic arms, and managed and designed production workflows.
 
+I also write about black soldier fly production and authored [The Black Soldier Fly Book](https://bsfbook.com/), a practical BSF farming guide for operators building insect protein facilities.
+
 ### Contact with me:
 
 <img align="left" alt="Email: " width="16px" src="https://raw.githubusercontent.com/iconic/open-iconic/1d1e8885c5031874b32f4e480e371ce2b1c24144/svg/envelope-closed.svg" /> marcos@aguayo.es
